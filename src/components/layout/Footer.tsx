@@ -9,8 +9,8 @@ const Footer: React.FC = () => {
   return (
     <footer className="bg-gray-900 text-white pt-16 pb-8">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div>
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-[18rem_auto_auto_auto_auto] xl:justify-between xl:pr-16 gap-8">
+          <div className="md:col-span-2 xl:col-span-1">
             <Logo inverted />
             <p className="mt-4 text-gray-400 text-sm leading-relaxed">
               Dr. Ram Prabhu is dedicated to helping you look and feel your best.
@@ -106,32 +106,53 @@ const Footer: React.FC = () => {
           </div>
 
           <div>
+            <h3 className="text-lg font-semibold mb-4">Our Addresses</h3>
+            <div className="space-y-4">
+              <div className="flex items-start">
+                <MapPin size={18} className="mr-2 mt-1 shrink-0 text-gray-400" />
+                <div className="text-gray-400 text-sm">
+                  <p className="font-semibold text-white">Address 1</p>
+                  <p>
+                    Lux Hospitals,<br />
+                    Plot No.116 Lumbini Avenue,<br />
+                    Gachibowli Near IKEA,<br />
+                    Hyderabad – 500081
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-start">
+                <MapPin size={18} className="mr-2 mt-1 shrink-0 text-gray-400" />
+                <div className="text-gray-400 text-sm">
+                  <p className="font-semibold text-white">Address 2</p>
+                  <p>
+                    560-A-50-III, Road No. 92,<br />
+                    MLA Colony, Jubilee Hills,<br />
+                    Hyderabad, Telangana – 500034
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
             <h3 className="text-lg font-semibold mb-4">Contact Us</h3>
             <ul className="space-y-4">
               <li className="flex items-start">
-                <Phone size={18} className="mr-2 mt-1 text-gray-400" />
+                <Phone size={18} className="mr-2 mt-1 shrink-0 text-gray-400" />
                 <div className="text-gray-400 text-sm">
                   <p>WhatsApp: 07969084444</p>
-                  <p>Clinic: 07969084439</p>
+                  <p>Call: 07969084439</p>
                 </div>
               </li>
               <li className="flex items-start">
-                <Mail size={18} className="mr-2 mt-1 text-gray-400" />
+                <Mail size={18} className="mr-2 mt-1 shrink-0 text-gray-400" />
                 <span className="text-gray-400 text-sm">ram.musham@gmail.com</span>
               </li>
               <li className="flex items-start">
-                <MapPin size={18} className="mr-2 mt-1 text-gray-400" />
-                <span className="text-gray-400 text-sm">
-                  Lux Hospitals, Plot No.116 Lumbini Avenue,<br />
-                  Gachibowli Near IKEA,<br />
-                  Hyderabad – 500081
-                </span>
-              </li>
-              <li className="flex items-start">
-                <Clock size={18} className="mr-2 mt-1 text-gray-400" />
+                <Clock size={18} className="mr-2 mt-1 shrink-0 text-gray-400" />
                 <div className="text-gray-400 text-sm">
-                  <p>VISIT OUR CLINIC - GACHIBOWLI, HYDERABAD</p>
-                      <p>TIMINGS- 9:00 AM - 4:00 PM</p>
+                  <p>VISIT OUR CLINIC -<br />GACHIBOWLI, HYDERABAD</p>
+                  <p>TIMINGS- 9:00 AM - 4:00 PM</p>
                 </div>
               </li>
               <li className="flex items-start">
